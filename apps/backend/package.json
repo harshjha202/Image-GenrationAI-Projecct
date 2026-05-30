@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "common": "*",
+    "db": "*"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
